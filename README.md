@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Cumbre App
 
-First, run the development server:
+<div align="center">
+  <img src="./public/cumbre_icon.svg" alt="Cumbre Logo" width="120" />
+</div>
+
+**Cumbre** es la red social enfocada en senderismo y actividades outdoor en México. Nuestro enfoque principal es *la comunidad y los eventos*, **NO** el tracking GPS. Buscamos conectar personas, no solo grabar rutas.
+
+---
+
+## 🏔️ Manifiesto
+
+Queremos inspirar a más mexicanos a explorar sus montañas, cañones y bosques. Cumbre es el punto de encuentro digital para encontrar tu próxima aventura real.
+
+## 📱 MVP Features
+
+### 1. Onboarding Personalizado
+- Selecciona tu estado y deportes favoritos (Hiking, Trail, MTB, Camping).
+- Crea tu perfil con foto y bio.
+
+### 2. Feed Comunitario
+Tres vistas dedicadas para inspirarte:
+- **📍 Mi Estado:** Lo que está pasando cerca de ti.
+- **🇲🇽 Nacional:** Las mejores rutas y postales de todo México.
+- **📅 Eventos:** Convocatorias próximas.
+- *Posts:* Fotos increíbles, ubicación, dificultad y enlace a la ruta (Wikiloc/AllTrails).
+
+### 3. Eventos y Salidas
+Descubre salidas organizadas por hosts locales.
+- **Filtros:** Nivel (Fácil, Medio, Difícil), Ubicación, Fecha.
+- **Smart Sort:** Distancia, Fecha, Popularidad.
+- **Detalles:** Cupos, Host verificado y botón de "Unirme".
+
+### 4. Comunidades
+Grupos públicos organizados por estado (ej. "Hikers Nuevo León", "Senderismo GDL").
+- Feed local y eventos exclusivos de la comunidad.
+- Directorio de miembros para conectar.
+
+### 5. Perfil de Aventurero
+- Tu pasaporte outdoor: Eventos creados, asistidos y comunidades.
+- Historial de tus publicaciones.
+
+## 🎨 Filosofía de Diseño
+- **Estilo:** Moderno y minimalista. Inspiración outdoor.
+- **Paleta:** Colores naturales (Verde bosque, Beige arena, Tierra).
+- **UI:** Limpia, "Instagram-like" pero adaptada al hiking. Cards con bordes suaves.
+- **Vibe:** Comunidad, aventura y respeto por la naturaleza.
+
+> **Nota importante:** En esta versión MVP deliberadamente **NO** incluimos chat privado, tracking GPS en tiempo real, ni gamificación compleja. Queremos que salgas a la montaña.
+
+---
+
+## 🛠️ Tecnologías
+
+El UI está construido con **Stitch** y **shadcn/ui**, sobre la robustez de **Next.js** y **Tailwind CSS**.
+
+## 🤝 Contribuciones y Código
+
+Aunque este proyecto acepta contribuciones de la comunidad para mejorar la experiencia de todos los senderistas, **no es Open Source** en el sentido tradicional de licencia permisiva. El código está disponible para colaborar, pero los derechos de la marca y la plataforma están reservados.
+
+¿Quieres ayudar? ¡Bienvenido al equipo!
+
+## 🚀 Instalación
+
+Este es un proyecto [Next.js](https://nextjs.org).
+
+Para correr el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
+# o
 yarn dev
-# or
+# o
 pnpm dev
-# or
+# o
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
